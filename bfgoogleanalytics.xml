@@ -2,7 +2,7 @@
 <extension type="plugin" version="1.6.0" group="system" method="upgrade">
 	<name>PLG_SYSTEM_BFGOOGLEANALYTICS</name>
 	<creationDate>13 December 2011</creationDate>
-	<version>7.0.2</version>
+	<version>8.0.0</version>
 	<author>Jonathan Brain</author>
 	<authorEmail>brainforge@btinternet.com</authorEmail>
 	<authorUrl>http://www.brainforge.co.uk</authorUrl>
@@ -27,7 +27,7 @@
 					layout="joomla.form.field.subform.repeatable-table"
 					description="PLG_SYSTEM_BFGOOGLEANALYTICS_TRACKINGCODES_DESC"
 					multiple="true"
-					min="1"
+					min="0"
 					max="10"
 				>
 					<form>
@@ -40,6 +40,13 @@
 						/>
 					</form>
 				</field>
+
+				<field
+						name="globaltagmanagerid"
+						type="text"
+						label="PLG_SYSTEM_BFGOOGLEANALYTICS_GLOBALTAGMANAGERID_LABEL"
+						default=""
+				/>
 			</fieldset>
 
 			<fieldset name="advanced">
@@ -49,6 +56,7 @@
 					   default="0"
 					   label="PLG_SYSTEM_BFGOOGLEANALYTICS_SHOWINDEVELOPMENT_LABEL"
 					   description="PLG_SYSTEM_BFGOOGLEANALYTICS_SHOWINDEVELOPMENT_DESC"
+					   filter="integer"
 				>
 					<option value="0">JOFF</option>
 					<option value="1">JON</option>
@@ -59,7 +67,9 @@
 					   layout="joomla.form.field.radio.switcher"
 					   default="0"
 					   label="PLG_SYSTEM_BFGOOGLEANALYTICS_SHOWINADMIN_LABEL"
-					   description="PLG_SYSTEM_BFGOOGLEANALYTICS_SHOWINADMIN_DESC">
+					   description="PLG_SYSTEM_BFGOOGLEANALYTICS_SHOWINADMIN_DESC"
+				>
+					filter="integer"
 					<option value="0">JOFF</option>
 					<option value="1">JON</option>
 				</field>
